@@ -1,0 +1,32 @@
+﻿// Decompiled with JetBrains decompiler
+// Type: Global.CodeEditorFocus
+// Assembly: Global, Version=9.9.1.1359, Culture=neutral, PublicKeyToken=null
+// MVID: 141F87B8-D258-48FA-B667-C9C8AD4501D2
+// Assembly location: D:\ZennoLab\RU\ZennoPoster Pro V7\7.8.9.0\Progs\Global.dll
+
+using System;
+
+#nullable disable
+namespace Global;
+
+public static class CodeEditorFocus
+{
+  private static bool _cSharpFocus;
+
+  public static bool AnyCodeEditorGotFocus { get; set; }
+
+  public static bool CSharpCodeBlockGotFocus
+  {
+    get => CodeEditorFocus._cSharpFocus;
+    set
+    {
+      CodeEditorFocus._cSharpFocus = value;
+      Action<bool> blockFocusChanged = CodeEditorFocus.OnCSharpCodeBlockFocusChanged;
+      if (blockFocusChanged == null)
+        return;
+      blockFocusChanged(CodeEditorFocus._cSharpFocus);
+    }
+  }
+
+  public static event Action<bool> OnCSharpCodeBlockFocusChanged;
+}

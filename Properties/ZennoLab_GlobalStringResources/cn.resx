@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="добавление_настройки_" xml:space="preserve">
+    <value>添加设置</value>
+  </data>
+  <data name="произошла_ошибка_загрузки_пакета_" xml:space="preserve">
+    <value>错误：无法加载Microsoft Visual C++ 2013（{0}）可再发行组件包。</value>
+  </data>
+  <data name="имя_файла_не_указано" xml:space="preserve">
+    <value>不指定文件名</value>
+  </data>
+  <data name="менеджер_настроек" xml:space="preserve">
+    <value>设置管理器</value>
+  </data>
+  <data name="ошибка_освобождения_потока_thread08408d70_c65f_4a68_a1e1_b8e00c3a533c" xml:space="preserve">
+    <value>ThreadHell 发布线程错误，删除正在使用的列表</value>
+  </data>
+  <data name="текущее_время_для_вашего_часового" xml:space="preserve">
+    <value>您所在时区的正确时间：</value>
+  </data>
+  <data name="укажите_свой_email_от_userarea" xml:space="preserve">
+    <value>请配置您用户面板的邮箱信息</value>
+  </data>
+  <data name="у_вас_установлено_некорректное_вр" xml:space="preserve">
+    <value>您目前所在的时区和系统时间不匹配，根据许可协议，您目前不允许使用此软件。请您设置正确的系统时间。软件将于5分钟后自动关闭，或关闭此窗口后立即退出。</value>
+  </data>
+  <data name="без_браузера" xml:space="preserve">
+    <value>Wthout browser</value>
+  </data>
+  <data name="пожалуйста_переустановите_данный_" xml:space="preserve">
+    <value>请手工重新安装此文件包</value>
+  </data>
+  <data name="сохранение_файла_настроек" xml:space="preserve">
+    <value>保存设置文件</value>
+  </data>
+  <data name="электронная_почта" xml:space="preserve">
+    <value>邮件地址</value>
+  </data>
+  <data name="загрузка_файла_настроек" xml:space="preserve">
+    <value>载入设置文件</value>
+  </data>
+  <data name="обращение_к_неинициализированному" xml:space="preserve">
+    <value>进入未初始化对象全局设置堆栈</value>
+  </data>
+  <data name="поиск_настройки_" xml:space="preserve">
+    <value>搜索设置</value>
+  </data>
+  <data name="авторизация" xml:space="preserve">
+    <value>授权</value>
+  </data>
+  <data name="найдено_более_одной_настройки" xml:space="preserve">
+    <value>找到一个以上的设置</value>
+  </data>
+  <data name="корректное_время_для_вашего_часов" xml:space="preserve">
+    <value>修正您所在的时区时间：</value>
+  </data>
+  <data name="ошибка_загрузки_потока_threadhell4335938a_d09a_4661_b942_b520f9f5a7fa" xml:space="preserve">
+    <value>加载ThreadHell线程错误,移除该进程</value>
+  </data>
+  <data name="ок" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <data name="обновлен" xml:space="preserve">
+    <value>更新：</value>
+  </data>
+  <data name="ошибка_добавления_потока_threadhe" xml:space="preserve">
+    <value>ThreadHell 添加线程错误</value>
+  </data>
+  <data name="не_показывать_снова" xml:space="preserve">
+    <value>不再显示</value>
+  </data>
+  <data name="не_могу_сохранить_данные_учетной_" xml:space="preserve">
+    <value>不能保存账户数据</value>
+  </data>
+  <data name="забыли_пароль" xml:space="preserve">
+    <value>忘记密码？</value>
+  </data>
+  <data name="версия_zennoposter" xml:space="preserve">
+    <value>ZennoPoster 版本：</value>
+  </data>
+  <data name="добавление_директории_с_настройка" xml:space="preserve">
+    <value>添加目录的设置</value>
+  </data>
+  <data name="выполняется_операция_подождите" xml:space="preserve">
+    <value>运行动作，请稍后</value>
+  </data>
+  <data name="выполнение_действий" xml:space="preserve">
+    <value>运行步骤</value>
+  </data>
+  <data name="определятся_ос" xml:space="preserve">
+    <value>由操作系统决定</value>
+  </data>
+  <data name="версия" xml:space="preserve">
+    <value>版本：</value>
+  </data>
+  <data name="вопрос" xml:space="preserve">
+    <value>问题</value>
+  </data>
+  <data name="ошибка" xml:space="preserve">
+    <value>错误:</value>
+  </data>
+  <data name="пароль" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="ошибкаbb2a335d_c795_434f_859f_b77a16cf8e29" xml:space="preserve">
+    <value>出错</value>
+  </data>
+  <data name="оповещение" xml:space="preserve">
+    <value>消息</value>
+  </data>
+  <data name="_0_и_выше" xml:space="preserve">
+    <value>{0} 以及更高版本</value>
+  </data>
+  <data name="hrefобсудить_на_форумеhref" xml:space="preserve">
+    <value>&lt;href&gt;在官方论坛中讨论&lt;/href&gt;</value>
+  </data>
+  <data name="написать_автору" xml:space="preserve">
+    <value>联系开发者：</value>
+  </data>
+  <data name="укажите_свой_пароль_от_userareaпа" xml:space="preserve">
+    <value>请在用户面板中配置您的密码，该密码已通过下单的邮件发送。</value>
+  </data>
+  <data name="_52000_и_выше" xml:space="preserve">
+    <value>5.20.0.0或更高版本</value>
+  </data>
+  <data name="ошибка_загрузки_потока_threadhell" xml:space="preserve">
+    <value>加载ThreadHell线程错误,线程忙碌</value>
+  </data>
+  <data name="ошибка_освобождения_потока_thread" xml:space="preserve">
+    <value>ThreadHell 发布线程错误，添加剩下的列表</value>
+  </data>
+  <data name="href0обсудить_на_форумеhref" xml:space="preserve">
+    <value>&lt;href={0}&gt;在官方论坛中讨论&lt;/href&gt;</value>
+  </data>
+</root>

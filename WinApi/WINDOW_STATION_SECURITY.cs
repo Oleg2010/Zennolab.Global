@@ -1,0 +1,22 @@
+﻿// Decompiled with JetBrains decompiler
+// Type: Global.WinApi.WINDOW_STATION_SECURITY
+// Assembly: Global, Version=9.9.1.1359, Culture=neutral, PublicKeyToken=null
+// MVID: 141F87B8-D258-48FA-B667-C9C8AD4501D2
+// Assembly location: D:\ZennoLab\RU\ZennoPoster Pro V7\7.8.9.0\Progs\Global.dll
+
+#nullable disable
+namespace Global.WinApi;
+
+public enum WINDOW_STATION_SECURITY : uint
+{
+  WINSTA_ENUMDESKTOPS = 1,
+  WINSTA_READATTRIBUTES = 2,
+  WINSTA_ACCESSCLIPBOARD = 4,
+  WINSTA_CREATEDESKTOP = 8,
+  WINSTA_WRITEATTRIBUTES = 16, // 0x00000010
+  WINSTA_ACCESSGLOBALATOMS = 32, // 0x00000020
+  WINSTA_EXITWINDOWS = 64, // 0x00000040
+  WINSTA_ENUMERATE = 256, // 0x00000100
+  WINSTA_READSCREEN = 512, // 0x00000200
+  WINSTA_ALL_ACCESS = 895, // 0x0000037F
+}
